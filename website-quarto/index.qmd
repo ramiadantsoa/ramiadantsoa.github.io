@@ -34,7 +34,9 @@ execute:
 ---
 
 ::: {#hero-heading}
-I am a Malagasy ecologist and develop mathematical and statistical models to better understand patterns and processes of biodiversity loss. I obtained a MSc in applied mathematics with Arthur Randrianarivony at the University of Antananarivo. I did a PhD with Ilkka Hanksi and Otso Ovaskainen at the University of Helsinki. I completed a first postdoc with Emma Goldberg at the University of Minnesota, and a second postdoc with Anthony Ives and Monica G. Turner at the University of Wisconsin-Madison (ACES), and is doing a third postdoc with Benjamin Roche at the University of Montpellier on COVID-19 modeling. I am the Scientific Director of Madagascar Biodiversity Center since 2023, and a Honorary Fellow of the University of Wisconsin-Madison since 2019.
+I hesitantly call myself a theoretical ecologist. I started as a pure mathematician, but motivated and inspired by Malagasy biodiversity, I decided to pursue a PhD in ecology and evolutionary biology. After ten years abroad, I decided to return to Madagascar (a) to faciliate and prioritize research on Malagasy biodiversity, and (b) to bring my two cents in research capacity building especially in the application of quantitative methods in ecology, evolution, and conservation.
+
+My overarching goal is to develop mathematical and statistical methods to understand patterns and process of biodiversity loss in Madagascar. Following various opportunities, circumstances, and curiosity, I ended up collaborating on a diversity of topics. While I still do theory, I would label myself as a free range scientist.
 
 :::
 <!-- hero-heading -->
