@@ -13,7 +13,7 @@ execute:
 
 ![](../images/covid.png){width="70%" fig-align="center"}
 
-Covid-19
+This concerted team effort attempted to understand and support covid-response in Madagascar and in Africa. My contribution was to develop spatially explicity and age-structured SIR models.
 
 ## Related Publications
 

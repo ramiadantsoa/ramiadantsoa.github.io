@@ -13,7 +13,7 @@ execute:
 
 ![](../images/syntheses.png){width="70%" fig-align="center"}
 
-Syntheses
+Collaborative thinking. One group of papers are on literature review on mobility during covid, agricultural trends in the USA, on forest restoration in Madagascar. The other groups are results of working group on grassy biomes in Madagascar, and on advancing theoretical ecology.
 
 ## Related Publications
 

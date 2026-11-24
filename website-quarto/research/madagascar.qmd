@@ -13,7 +13,7 @@ execute:
 
 ![](../images/madagascar.png){width="70%" fig-align="center"}
 
-I combine spatial ecology and landscape ecology for conservation biology applications to quantify the loss of habitat quality, quantity, and fragmentation in Madagascar, and elaborate on how the species–area relationship (SAR) and its derivatives can estimate biodiversity loss.
+Understanding pattern and process of biodiversity loss has been the original motivation but I have been distracted with work on covid and when overseeing research on edible insects.
 
 ## Related Publications
 

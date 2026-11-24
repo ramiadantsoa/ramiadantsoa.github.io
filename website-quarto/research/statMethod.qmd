@@ -13,7 +13,7 @@ execute:
 
 ![](../images/stat.png){width="70%" fig-align="center"}
 
-Stat
+This a collection of papers, that I think the statistical methods are original. In a couple of  cases, there were a need to develop methods from scratch: the phylogenetic comparative method and estimating uncertainity in spore concentration. In the other work, I used methods that are rather uncommon in the field. The spatiotemporal received for insight but also the creative (corrected) approach to analyze yield trends.
 
 ## Related Publications
 
