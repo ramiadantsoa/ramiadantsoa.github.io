@@ -3,7 +3,7 @@ title: "Research"
 toc: false
 ---
 
-I work at the interface of theoretical ecology and conservation biology, assessing the roles of environmental variability, spatial processes, and species interactions in ecosystem stability and resilience.
+Below are loose attempts to group various research approach, themes, and interest.
 
 ::: {.grid .gy-4}
 
@@ -13,7 +13,7 @@ I work at the interface of theoretical ecology and conservation biology, assessi
 
 ::: {.card-body}
 #### [Madagascar](research/madagascar.qmd){.stretched-link .text-decoration-none}
-Quantifying habitat loss and fragmentation in Madagascar and using species–area relationships to estimate biodiversity loss.
+Anything that relates to Madagascar, although I would highlight research on biodiversity change
 :::
 :::
 :::
@@ -24,7 +24,7 @@ Quantifying habitat loss and fragmentation in Madagascar and using species–are
 
 ::: {.card-body}
 #### [Theory](research/theory.qmd){.stretched-link .text-decoration-none}
-Using metabolic theory to understand thermal performance curves and regeneration strategies under disturbance regimes.
+Mostly mechanisms of species coexistence and change in abundance patterns as a function of external drivers
 :::
 :::
 :::
@@ -35,7 +35,7 @@ Using metabolic theory to understand thermal performance curves and regeneration
 
 ::: {.card-body}
 #### [Statistical Methods](research/statMethod.qmd){.stretched-link .text-decoration-none}
-Applying statistical techniques to analyze ecological data and inform conservation decisions.
+Developing new methods or applying unconventional approach to reveal new patterns in existing dataset.
 :::
 :::
 :::
@@ -46,7 +46,7 @@ Applying statistical techniques to analyze ecological data and inform conservati
 
 ::: {.card-body}
 #### [Syntheses](research/syntheses.qmd){.stretched-link .text-decoration-none}
-Integrating ecological knowledge to inform conservation strategies.
+This should not be a category, but it is fun to collate different perspectives
 :::
 :::
 :::
@@ -57,7 +57,7 @@ Integrating ecological knowledge to inform conservation strategies.
 
 ::: {.card-body}
 #### [Covid-19](research/covid.qmd){.stretched-link .text-decoration-none}
-Assessing the impact of Covid-19 on ecological systems and conservation efforts.
+Because, I am one of the dynamical modelers that tried to be useful during the covid time
 :::
 :::
 :::
@@ -68,7 +68,7 @@ Assessing the impact of Covid-19 on ecological systems and conservation efforts.
 
 ::: {.card-body}
 #### [Entomo](research/entomo.qmd){.stretched-link .text-decoration-none}
-Studying the ecology and conservation of entomological systems.
+I blame my PhD and postdoc advisors who convinced me that insects can be a convenient system (and fascinating).
 :::
 :::
 :::
