@@ -5,9 +5,12 @@ library(htmltools)
 `%||%` <- function(a, b) if (is.null(a) || length(a) == 0) b else a
 nz_chr <- function(x) ifelse(is.na(x) | trimws(x) == "", NA_character_, x)
 
-strip_braces <- function(x) {
+# 1. Replaces strip_braces(): converts \textit{} / \emph{} to <i></i>, then removes {}
+format_bib_text <- function(x) {
   if (is.null(x) || length(x) == 0) return(NA_character_)
-  gsub("[{}]", "", as.character(x), perl = TRUE)
+  x <- as.character(x)
+  x <- gsub("\\\\(?:textit|emph)\\{([^}]+)\\}", "<i>\\1</i>", x, perl = TRUE)
+  gsub("[{}]", "", x, perl = TRUE)
 }
 
 fmt_authors_card <- function(entry) {
@@ -29,10 +32,11 @@ render_pubs <- function(bib_path = "publications.bib", topic = NULL) {
     entry = lapply(keys, function(k) bib[k])
   ) |>
     mutate(
-      title        = map_chr(entry, ~ strip_braces(.x$title %||% "")),
+      # 2. Call format_bib_text() instead of strip_braces()
+      title        = map_chr(entry, ~ format_bib_text(.x$title %||% "")),
       authors_card = map_chr(entry, fmt_authors_card),
       year         = map_chr(entry, ~ as.character(.x$year %||% .x$date %||% "")),
-      venue        = map_chr(entry, ~ strip_braces(.x$journal %||% .x$booktitle %||% "")),
+      venue        = map_chr(entry, ~ format_bib_text(.x$journal %||% .x$booktitle %||% "")),
       abstract     = map_chr(entry, ~ .x$abstract %||% NA_character_),
       keywords     = map_chr(entry, ~ tolower(as.character(.x$keywords %||% ""))),
       doi          = map_chr(entry, ~ .x$doi %||% NA_character_),
@@ -57,10 +61,11 @@ render_pubs <- function(bib_path = "publications.bib", topic = NULL) {
       tags$div(class = "payload-bibtex",   bibtex   %||% "")
     )
 
+    # 3. Wrap title in HTML() so <i> tags render instead of showing as literal text
     ttl_node <- if (isTRUE(nzchar(doi_url %||% ""))) {
-      tags$div(class = "pub-title", tags$a(title, href = doi_url, target = "_blank", rel = "noopener"))
+      tags$div(class = "pub-title", tags$a(HTML(title), href = doi_url, target = "_blank", rel = "noopener"))
     } else {
-      tags$div(class = "pub-title", title)
+      tags$div(class = "pub-title", HTML(title))
     }
 
     venue_year <- paste(
