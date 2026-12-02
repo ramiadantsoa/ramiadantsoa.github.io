@@ -57,7 +57,7 @@ This should not be a category, but it is fun to collate different perspectives.
 
 ::: {.card-body}
 #### [COVID-19](research/covid.qmd){.stretched-link .text-decoration-none}
-Because I am one of the dynamical modelers who tried to be useful during the COVID-19 pandemic.
+Because I am one of the mechanistic modelers who tried to be useful during the COVID-19 pandemic.
 :::
 :::
 :::
@@ -67,7 +67,7 @@ Because I am one of the dynamical modelers who tried to be useful during the COV
 ![](images/entomo_logo.png){.card-img-top}
 
 ::: {.card-body}
-#### [Entomo](research/entomo.qmd){.stretched-link .text-decoration-none}
+#### [Entomology](research/entomo.qmd){.stretched-link .text-decoration-none}
 I blame my PhD and postdoc advisors, who convinced me that insects can be a convenient (and fascinating) modelsystem .
 :::
 :::

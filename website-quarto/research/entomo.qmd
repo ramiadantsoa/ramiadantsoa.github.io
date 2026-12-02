@@ -13,7 +13,7 @@ execute:
 
 ![](../images/entomo_logo.png){width="20%" fig-align="center"}
 
-Most of the papers here are the result of research I oversaw on edible insects and frass. However, I am still brainstorming on using Malagasy insects as a model system for biodiversity loss.
+Most of the papers here are the result of research I oversaw on edible insects and frass. However, I am still brainstorming on using Malagasy insects as a model system to understand patterns and processes of biodiversity loss.
 
 ## Related Publications
 
