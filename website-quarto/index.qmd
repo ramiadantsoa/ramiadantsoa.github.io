@@ -1,7 +1,7 @@
 ---
 title: "Tanjona Ramiadantsoa"
 pagetitle: "Tanjona Ramiadantsoa"
-subtitle: "Free range scientist"
+subtitle: "Free-range scientist"
 image: images/photo_tanjona_square.jpg
 image-alt: "Tanjona Ramiadantsoa"
 
@@ -34,9 +34,9 @@ execute:
 ---
 
 ::: {#hero-heading}
-I hesitantly call myself a theoretical ecologist. I started as a pure mathematician, but motivated and inspired by Malagasy biodiversity, I decided to pursue a PhD in ecology and evolutionary biology. After ten years abroad, I decided to return to Madagascar (a) to faciliate and prioritize research on Malagasy biodiversity, and (b) to bring my two cents in research capacity building especially in the application of quantitative methods in ecology, evolution, and conservation.
+I hesitantly call myself a theoretical ecologist. I started as a pure mathematician, but motivated and inspired by Malagasy biodiversity, I decided to pursue a PhD in ecology and evolutionary biology. After ten years abroad, I decided to return to Madagascar (a) to facilitate and prioritize research on Malagasy biodiversity, and (b) to contribute my two cents towards research capacity building, especially in the application of quantitative methods in ecology, evolution, and conservation.
 
-My overarching goal is to develop mathematical and statistical methods to understand patterns and process of biodiversity loss in Madagascar. Following various opportunities, circumstances, and curiosity, I ended up collaborating on a diversity of topics. While I still do theory, I would label myself as a free range scientist.
+My overarching goal is to develop mathematical and statistical methods to understand patterns and processes of biodiversity loss in Madagascar. Following various opportunities, circumstances, and curiosity, I ended up collaborating on a diversity of topics. While I still do theory, I would label myself as a free-range scientist.
 
 :::
 <!-- hero-heading -->

@@ -17,8 +17,7 @@ Attempts to contribute to science and society outside the traditional realm of a
 
 ::: {.outreach-body}
 #### [A handbook of quantitative methods](https://ramiadantsoa.github.io/haitao/)
-A free handbook to illustrate the application of maths, stats, and R programming in ecology and data-orriented science
-
+A free handbook to illustrate the application of maths, stats, and R programming in ecology and data-oriented science.
 :::
 :::
 
@@ -26,8 +25,8 @@ A free handbook to illustrate the application of maths, stats, and R programming
 ![](images/dlc_logo.png){.outreach-logo}
 
 ::: {.outreach-body}
-#### [Duke Lemur Center / ECOS](https://lemur.duke.edu/)
-A potentially controversial reflection on the needs of scientists in under-resourced areas and prioritization in capacity building
+#### [Needs of Early-Career Scientists in Madagascar](https://lemur.duke.edu/early-career-scientists-in-madagascar/)
+A potentially controversial reflection on the needs of scientists in under-resourced areas and prioritization in capacity building.
 :::
 :::
 
@@ -35,8 +34,8 @@ A potentially controversial reflection on the needs of scientists in under-resou
 ![](images/ilkka_legacy.png){.outreach-logo}
 
 ::: {.outreach-body}
-#### [Tribute to Ilkka Hanski](https://www.luontoverkko.fi/)
-Inspired by the life of Ilkka Hanski, it is my take on overlooked legacies of great researchers
+#### [Beyond Measurable Legacies](https://en.luontoverkko.fi/post/beyond-measurable-legacies-1)
+Inspired by the life of Ilkka Hanski, it is my take on overlooked legacies of great researchers.
 :::
 :::
 
@@ -44,19 +43,19 @@ Inspired by the life of Ilkka Hanski, it is my take on overlooked legacies of gr
 ![](images/explorer_home.png){.outreach-logo}
 
 ::: {.outreach-body}
-#### [Explorer Home](https://www.youtube.com/watch?v=a8Wvlo4szcc)
-Explaining theoretical ecology to a general audience, I am not sure I succeeded.
+#### [Mathématiques et Ecologie](https://www.youtube.com/watch?v=a8Wvlo4szcc)
+Explaining theoretical ecology to a general audience--I am not sure I succeeded.
 :::
 :::
 
-## Stuff they wrote, but included me
+## Stuff they wrote, featuring me
 
 ::: {.outreach-item}
 ![](images/uw-crest-color-web-digital.png){.outreach-logo}
 
 ::: {.outreach-body}
 #### [Scientist gives back in Madagascar](https://news.wisc.edu/from-helsinki-to-minneapolis-to-madison-scientist-gives-back-in-madagascar/)
-Quite invasive, but this is pretty much everything you need to know about me, my core values and aspirations
+Quite candid, but this is pretty much everything you need to know about me, my core values and aspirations.
 :::
 :::
 
@@ -72,11 +71,11 @@ A Devex article on black soldier fly farming research for sustainable agricultur
 ## Stuff I founded
 
 ::: {.outreach-item}
-![](images/devex.png){.outreach-logo}
+![](images/e2m2_logo.png){.outreach-logo}
 
 ::: {.outreach-body}
 #### [E2M2](https://www.e2m2.org)
-A weeklong workshop co-founded with Cara E. Brook in 2015, it stands for Ecological and Epidemiological Modeling in Madagascar
+A weeklong workshop co-founded with Cara E. Brook in 2014; the acronym stands for Ecological and Epidemiological Modeling in Madagascar.
 :::
 :::
 
@@ -84,8 +83,8 @@ A weeklong workshop co-founded with Cara E. Brook in 2015, it stands for Ecologi
 ![](images/MBC_background.png){.outreach-logo}
 
 ::: {.outreach-body}
-#### [Seminar series](https://www.youtube.com/MBC/playlist)
-A seminar series hosted for local and foreign scientists to share their research. 
+#### [Seminar series](https://youtube.com/playlist?list=PLDwjA44rDhOU&si=oKAeVTedSd_mqiPu)
+A seminar series hosted for local and foreign scientists to share their research.
 :::
 :::
 
@@ -93,8 +92,8 @@ A seminar series hosted for local and foreign scientists to share their research
 ![](images/mahaliana.png){.outreach-logo}
 
 ::: {.outreach-body}
-#### [Amorom-patana](https://www.mahaliana.org)
+#### [Amorom-patana](https://www.facebook.com/share/p/1E7LBi36s9/)
 A collaborative platform to exchange ideas, discuss, learn, and
-resolve problems related to scientific researc
+resolve problems related to scientific research.
 :::
 :::

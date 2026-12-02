@@ -13,7 +13,7 @@ execute:
 
 ![](../images/syntheses.png){width="70%" fig-align="center"}
 
-Collaborative thinking. One group of papers are on literature review on mobility during covid, agricultural trends in the USA, on forest restoration in Madagascar. The other groups are results of working group on grassy biomes in Madagascar, and on advancing theoretical ecology. I am also part of a international group to understand the impact of invasive species (Invapact)[Add link]
+Collaborative thinking. One group of papers consists of literature reviews on mobility during COVID, agricultural trends in the USA, and forest regeneration in Madagascar. The other groups are the results of working groups on grassy biomes in Madagascar, and on advancing theoretical ecology. I am also part of an international group to understand the impact of invasive species [(Invapact)](https://www.biodiversitydynamics.fr/invapact3/).
 
 ## Related Publications
 

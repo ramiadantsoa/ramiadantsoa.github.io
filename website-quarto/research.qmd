@@ -3,7 +3,7 @@ title: "Research"
 toc: false
 ---
 
-Below are loose attempts to group various research approach, themes, and interest.
+Below are loose attempts to group various research approaches, themes, and interests.
 
 ::: {.grid .gy-4}
 
@@ -13,7 +13,7 @@ Below are loose attempts to group various research approach, themes, and interes
 
 ::: {.card-body}
 #### [Madagascar](research/madagascar.qmd){.stretched-link .text-decoration-none}
-Anything that relates to Madagascar, although I would highlight research on biodiversity change
+Anything that relates to Madagascar, although I would highlight research on biodiversity change.
 :::
 :::
 :::
@@ -24,7 +24,7 @@ Anything that relates to Madagascar, although I would highlight research on biod
 
 ::: {.card-body}
 #### [Theory](research/theory.qmd){.stretched-link .text-decoration-none}
-Mostly mechanisms of species coexistence and change in abundance patterns as a function of external drivers
+Mostly mechanisms of species coexistence and change in abundance patterns as a function of external drivers.
 :::
 :::
 :::
@@ -35,7 +35,7 @@ Mostly mechanisms of species coexistence and change in abundance patterns as a f
 
 ::: {.card-body}
 #### [Statistical Methods](research/statMethod.qmd){.stretched-link .text-decoration-none}
-Developing new methods or applying unconventional approach to reveal new patterns in existing dataset.
+Developing new methods or applying unconventional approaches to reveal new patterns in existing datasets.
 :::
 :::
 :::
@@ -46,7 +46,7 @@ Developing new methods or applying unconventional approach to reveal new pattern
 
 ::: {.card-body}
 #### [Syntheses](research/syntheses.qmd){.stretched-link .text-decoration-none}
-This should not be a category, but it is fun to collate different perspectives
+This should not be a category, but it is fun to collate different perspectives.
 :::
 :::
 :::
@@ -56,19 +56,19 @@ This should not be a category, but it is fun to collate different perspectives
 ![](images/covid.png){.card-img-top}
 
 ::: {.card-body}
-#### [Covid-19](research/covid.qmd){.stretched-link .text-decoration-none}
-Because, I am one of the dynamical modelers that tried to be useful during the covid time
+#### [COVID-19](research/covid.qmd){.stretched-link .text-decoration-none}
+Because I am one of the dynamical modelers who tried to be useful during the COVID-19 pandemic.
 :::
 :::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100}
-![](images/entomo.png){.card-img-top}
+![](images/entomo_logo.png){.card-img-top}
 
 ::: {.card-body}
 #### [Entomo](research/entomo.qmd){.stretched-link .text-decoration-none}
-I blame my PhD and postdoc advisors who convinced me that insects can be a convenient system (and fascinating).
+I blame my PhD and postdoc advisors, who convinced me that insects can be a convenient (and fascinating) modelsystem .
 :::
 :::
 :::
