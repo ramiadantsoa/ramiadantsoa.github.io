@@ -96,11 +96,21 @@
 #quarto-appendix { display: none; }
 
 /* Research topic card images */
+.card > p:first-child,
+.card > figure:first-child {
+  margin-bottom: 0;
+}
+
 .card .card-img-top {
-  height: 180px;
+  max-height: 160px;
+  height: auto;
   width: 100%;
   object-fit: contain;
-  padding: 1.25rem 1.25rem 0.25rem 1.25rem;
+  padding: 1.25rem 1.25rem 0 1.25rem;
+}
+
+.card .card-body {
+  padding-top: 0.5rem;
 }
 
 /* Embedded CV viewer */
