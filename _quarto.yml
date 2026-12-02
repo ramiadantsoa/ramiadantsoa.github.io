@@ -21,9 +21,9 @@ website:
     center: Made with
       [![](https://quarto.org/quarto.png){fig-alt="Quarto" width=65px}](https://quarto.org/)
     right:
-      - icon: envelope
-        href: contact.html
-        aria-label: Contact
+      # - icon: envelope
+      #   href: contact.html
+      #   aria-label: Contact
       - icon: github
         aria-label: GitHub
         href: https://github.com/ramiadantsoa
