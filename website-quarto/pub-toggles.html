@@ -22,8 +22,6 @@
       const pre = document.createElement('pre');
       pre.textContent = html;
       contentEl.appendChild(pre);
-    } else if (mode === 'abstract') {
-      contentEl.textContent = html;
     } else {
       contentEl.innerHTML = html;
     }
@@ -45,8 +43,8 @@
 
       if (action === 'abstract') {
         const payloadEl = card.querySelector('.payload-abstract');
-        const text = (payloadEl?.textContent || 'No abstract available.').trim();
-        showPanel(card, label, text, 'abstract');
+        const html = (payloadEl?.innerHTML || 'No abstract available.').trim();
+        showPanel(card, label, html, 'abstract');
         return;
       }
 

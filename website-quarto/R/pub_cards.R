@@ -4,12 +4,29 @@ library(htmltools)
 
 `%||%` <- function(a, b) if (is.null(a) || length(a) == 0) b else a
 nz_chr <- function(x) ifelse(is.na(x) | trimws(x) == "", NA_character_, x)
-
-# 1. Replaces strip_braces(): converts \textit{} / \emph{} to <i></i>, then removes {}
 format_bib_text <- function(x) {
-  if (is.null(x) || length(x) == 0) return(NA_character_)
+  if (is.null(x) || length(x) == 0 || is.na(x)) return(NA_character_)
   x <- as.character(x)
+
+  # Line breaks & paragraphs: \newline, \\, or \par
+  x <- gsub("\\\\(?:newline|par)\\b|\\\\\\\\", "<br>", x, perl = TRUE)
+
+  # Italics & Bold: \textit{...}, \emph{...}, \textbf{...}
   x <- gsub("\\\\(?:textit|emph)\\{([^}]+)\\}", "<i>\\1</i>", x, perl = TRUE)
+  x <- gsub("\\\\textbf\\{([^}]+)\\}", "<b>\\1</b>", x, perl = TRUE)
+
+  # Superscripts & Subscripts: $^{2}$, ^2, $_{2}$, _2, \textsuperscript{...}
+  x <- gsub("\\\\textsuperscript\\{([^}]+)\\}", "<sup>\\1</sup>", x, perl = TRUE)
+  x <- gsub("\\\\textsubscript\\{([^}]+)\\}", "<sub>\\1</sub>", x, perl = TRUE)
+  x <- gsub("\\$?\\^\\{?([^{}$\\s]+)\\}?\\$?", "<sup>\\1</sup>", x, perl = TRUE)
+  x <- gsub("\\$?_\\{?([^{}$\\s]+)\\}?\\$?", "<sub>\\1</sub>", x, perl = TRUE)
+
+  # Common LaTeX symbols & escaped punctuation
+  x <- gsub("\\\\([%&$#_])", "\\1", x, perl = TRUE)
+  x <- gsub("---", "&mdash;", x, fixed = TRUE)
+  x <- gsub("--", "&ndash;", x, fixed = TRUE)
+
+  # Strip remaining protective BibTeX braces
   gsub("[{}]", "", x, perl = TRUE)
 }
 
@@ -37,7 +54,7 @@ render_pubs <- function(bib_path = "publications.bib", topic = NULL) {
       authors_card = map_chr(entry, fmt_authors_card),
       year         = map_chr(entry, ~ as.character(.x$year %||% .x$date %||% "")),
       venue        = map_chr(entry, ~ format_bib_text(.x$journal %||% .x$booktitle %||% "")),
-      abstract     = map_chr(entry, ~ .x$abstract %||% NA_character_),
+      abstract     = map_chr(entry, ~ format_bib_text(.x$abstract %||% NA_character_)),
       keywords     = map_chr(entry, ~ tolower(as.character(.x$keywords %||% ""))),
       doi          = map_chr(entry, ~ .x$doi %||% NA_character_),
       url_fallback = map_chr(entry, ~ .x$url %||% NA_character_),
@@ -57,7 +74,7 @@ render_pubs <- function(bib_path = "publications.bib", topic = NULL) {
   cards <- pmap(rows, function(key, title, authors_card, year, venue, abstract, bibtex, doi_url, ...) {
     payloads <- tags$div(
       style = "display:none;",
-      tags$div(class = "payload-abstract", abstract %||% ""),
+      tags$div(class = "payload-abstract", HTML(abstract %||% "")),
       tags$div(class = "payload-bibtex",   bibtex   %||% "")
     )
 
