@@ -37,6 +37,7 @@ format:
     toc: true
     anchor-sections: false
     include-after-body: pub-toggles.html
+    link-external-newwindow: true
 
 
 
