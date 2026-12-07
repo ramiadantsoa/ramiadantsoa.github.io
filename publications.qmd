@@ -13,7 +13,7 @@ execute:
 
 ## Publications
 
-Click a paper's *title* to visit the publisher page. *Abstract*, *Citation*, and *BibTeX* reveal the summary, formatted reference, and BibTeX entry (click again to close).
+Click a paper's title to visit the publisher page, and the Abstract and BibTeX to reveal the summary and BibTeX entry (click again to close).
 
 ```{r}
 source("R/pub_cards.R")
